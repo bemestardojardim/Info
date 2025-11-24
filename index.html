@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Requisitos Legales para Instituições de Reabilitação no Brasil</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --secondary: #3498db;
+            --accent1: #e74c3c;
+            --accent2: #2ecc71;
+            --light: #ecf0f1;
+            --dark: #34495e;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f7fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--dark));
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            border-radius: 0 0 10px 10px;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+        
+        .subtitle {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .intro {
+            background-color: white;
+            padding: 2rem;
+            border-radius: 10px;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        
+        .comparison-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-bottom: 2rem;
+        }
+        
+        .card {
+            flex: 1;
+            min-width: 300px;
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .card-header {
+            padding: 1.5rem;
+            color: white;
+            text-align: center;
+        }
+        
+        .non-profit .card-header {
+            background-color: var(--accent2);
+        }
+        
+        .profit .card-header {
+            background-color: var(--accent1);
+        }
+        
+        .card-body {
+            padding: 1.5rem;
+        }
+        
+        .requirement-section {
+            margin-bottom: 1.5rem;
+        }
+        
+        .requirement-section h3 {
+            border-bottom: 2px solid var(--light);
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+            color: var(--primary);
+        }
+        
+        .requirement-list {
+            list-style-type: none;
+        }
+        
+        .requirement-list li {
+            padding: 0.5rem 0;
+            border-bottom: 1px dotted #eee;
+        }
+        
+        .requirement-list li:before {
+            content: "•";
+            color: var(--secondary);
+            font-weight: bold;
+            display: inline-block;
+            width: 1em;
+            margin-left: -1em;
+        }
+        
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 2rem 0;
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        
+        .comparison-table th, .comparison-table td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .comparison-table th {
+            background-color: var(--primary);
+            color: white;
+        }
+        
+        .comparison-table tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        
+        .highlight {
+            background-color: #fff9e6;
+            padding: 1.5rem;
+            border-left: 4px solid #f1c40f;
+            margin: 1.5rem 0;
+            border-radius: 0 5px 5px 0;
+        }
+        
+        .footer {
+            background-color: var(--dark);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+            border-radius: 10px 10px 0 0;
+            margin-top: 2rem;
+        }
+        
+        .legal-note {
+            font-size: 0.9rem;
+            opacity: 0.8;
+            margin-top: 1rem;
+        }
+        
+        @media (max-width: 768px) {
+            .comparison-container {
+                flex-direction: column;
+            }
+            
+            .card {
+                min-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Requisitos Legales para Instituições de Reabilitação para Pessoas com Dependência Química no Brasil</h1>
+            <p class="subtitle">Separación por Tipo (Sin Fines de Lucro vs. Con Fines de Lucro) - Baseado na legislação vigente em 2025</p>
+        </div>
+    </header>
+    
+    <div class="container">
+        <section class="intro">
+            <p>Baseado na legislação vigente em 2025, como a Lei 13.840/2019 (que altera a Lei de Drogas 11.343/2006), normativas da ANVISA (Resolução RDC nº 29/2011, Nota Técnica nº 14/2025) e regulamentações do Ministério do Desenvolvimento Social (MDS), as instituições de reabilitação se dividem principalmente em <strong>Comunidades Terapêuticas Acolhedoras</strong> (enfoque social e de convivência, tipicamente sem fins lucrativos) e <strong>Clínicas Médicas Especializadas em Dependência Química</strong> (enfoque médico-hospitalário, que podem ser lucrativas).</p>
+        </section>
+        
+        <div class="highlight">
+            <p><strong>Diferença Fundamental:</strong> As entidades <strong>sem fins lucrativos</strong> (filantrópicas ou associações civis) devem constituir-se como pessoas jurídicas sem distribuição de lucros, permitindo acesso a financiamento público (via Sisnad e FUNAD), isenções fiscais (CEBAS) e incentivos tributários, mas com maior fiscalização social. Já as entidades <strong>com fins lucrativos</strong> (empresas privadas) operam como negócios, pagam impostos plenos, não acessam subsídios públicos diretos, mas têm maior flexibilidade na gestão e cobrança de serviços privados.</p>
+        </div>
+        
+        <div class="comparison-container">
+            <div class="card non-profit">
+                <div class="card-header">
+                    <h2>Sem Fins Lucrativos</h2>
+                    <p>Comunidades Terapêuticas Acolhedoras</p>
+                </div>
+                <div class="card-body">
+                    <div class="requirement-section">
+                        <h3>Constituição Legal da Entidade</h3>
+                        <ul class="requirement-list">
+                            <li>Forma: Associação civil ou fundação sem fins lucrativos (Lei 10.406/2002 - Código Civil)</li>
+                            <li>Documentos: Estatuto social aprovado por assembleia de fundadores (mínimo 2 pessoas), ata de constituição em cartório, inscrição no Registro Civil de Pessoas Jurídicas</li>
+                            <li>CNPJ: Solicitar na Receita Federal com natureza "sem fins lucrativos"</li>
+                            <li>Títulos adicionais: Certificado de Entidade Beneficente de Assistência Social (CEBAS) do MDS para isenções fiscais; Certificado de Utilidade Pública para doações dedutíveis</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="requirement-section">
+                        <h3>Licenças e Autorizações Sanitárias</h3>
+                        <ul class="requirement-list">
+                            <li>Alvará Sanitário: Emitido pela Vigilância Sanitária municipal/estadual (RDC ANVISA nº 29/2011)</li>
+                            <li>Certificação MDS: Obrigatória para Sisnad (Portaria MDS nº 591/2013 e Decreto 11.392/2023)</li>
+                            <li>Proibições: Não se permite internação involuntária (apenas voluntária e transitória, até 9 meses)</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="requirement-section">
+                        <h3>Responsabilidade Técnica e Equipe Profissional</h3>
+                        <ul class="requirement-list">
+                            <li>Responsável Técnico (RT): Profissional de nível superior (não necessariamente médico; pode ser psicólogo ou assistente social), com capacitação em drogadicção (mín. 40h)</li>
+                            <li>Equipe: Multidisciplinar (voluntários permitidos), focado em convivência e ajuda mútua</li>
+                            <li>Plano Individual de Atenção (PIA) em 30 dias, com participação familiar</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="requirement-section">
+                        <h3>Infraestrutura e Operação</h3>
+                        <ul class="requirement-list">
+                            <li>Edifício: Acessível, seguro (AVCB de bombeiros), áreas para convivência e atividades sociais (não isolamento)</li>
+                            <li>Operação: Acolhimento voluntário, baseado em pares; registros de fichas individuais sem identidade revelada</li>
+                            <li>Fiscalização: MDS e Vigilância; sanções por não cumprimento incluem perda de certificação</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="card profit">
+                <div class="card-header">
+                    <h2>Com Fins Lucrativos</h2>
+                    <p>Clínicas Médicas Especializadas</p>
+                </div>
+                <div class="card-body">
+                    <div class="requirement-section">
+                        <h3>Constituição Legal da Entidade</h3>
+                        <ul class="requirement-list">
+                            <li>Forma: Sociedade Limitada (Ltda.) ou Anônima (S/A) (Código Civil e Lei 6.404/1976)</li>
+                            <li>Documentos: Contrato social registrado na Junta Comercial, CNPJ como empresa lucrativa (atividades de saúde privada)</li>
+                            <li>Sem títulos filantrópicos: Não CEBAS nem isenções; tributação plena (IR, CSLL, PIS/COFINS)</li>
+                            <li>Doações não dedutíveis como gasto operacional</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="requirement-section">
+                        <h3>Licenças e Autorizações Sanitárias</h3>
+                        <ul class="requirement-list">
+                            <li>Alvará Sanitário: ANVISA e Vigilância Sanitária (RDC nº 50/2002, 63/2011, 222/2018; Nota Técnica ANVISA nº 53/2022 e nº 14/2025)</li>
+                            <li>Autorizações adicionais: Registro no CRM/CRP regional; Parecer CFM nº 8/2021 para estrutura médico-hospitalar</li>
+                            <li>Internação: Permite involuntária (máx. 90 dias, com ordem judicial e notificação ao MP em 72h)</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="requirement-section">
+                        <h3>Responsabilidade Técnica e Equipe Profissional</h3>
+                        <ul class="requirement-list">
+                            <li>RT: Obrigatoriamente médico (psiquiatra preferencialmente), com registro CRM e experiência em adicções</li>
+                            <li>Equipe 24/7, multidisciplinar (psicólogos, enfermeiros)</li>
+                            <li>Avaliação: Médica inicial obrigatória; PIA com prescrições farmacológicas</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="requirement-section">
+                        <h3>Infraestrutura e Operação</h3>
+                        <ul class="requirement-list">
+                            <li>Edifício: Hospitalar (equipamentos médicos, salas de emergência), conforme RDC ANVISA; acessível e com normas de biossegurança</li>
+                            <li>Operação: Internação médica, com fluxo ao SUS para emergências; registros clínicos detalhados e éticos</li>
+                            <li>Fiscalização: ANVISA e CFM; multas ou fechamento por descumprimentos sanitários</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <h2 style="text-align: center; margin: 2rem 0; color: var(--primary);">Comparação Detalhada</h2>
+        
+        <table class="comparison-table">
+            <thead>
+                <tr>
+                    <th>Aspecto</th>
+                    <th>Sem Fins Lucrativos (Comunidades)</th>
+                    <th>Com Fins Lucrativos (Clínicas)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Forma Jurídica</strong></td>
+                    <td>Associação/fundação sem lucro</td>
+                    <td>Empresa Ltda./S/A</td>
+                </tr>
+                <tr>
+                    <td><strong>Classificação CNAE</strong></td>
+                    <td>8730-1/99 (assistência social) ou 8720-4/99 (com serviços de saúde esporádicos)</td>
+                    <td>8610-1/01 (Clínica Médica com Internação)</td>
+                </tr>
+                <tr>
+                    <td><strong>Acesso a Financiamento</strong></td>
+                    <td>Subsídios públicos, doações dedutíveis</td>
+                    <td>Apenas privado, sem incentivos</td>
+                </tr>
+                <tr>
+                    <td><strong>Internação</strong></td>
+                    <td>Apenas voluntária, transitória</td>
+                    <td>Voluntária ou involuntária (limitada)</td>
+                </tr>
+                <tr>
+                    <td><strong>Equipo Principal</strong></td>
+                    <td>Social/convivencial</td>
+                    <td>Médico-hospitalar</td>
+                </tr>
+                <tr>
+                    <td><strong>Responsável Técnico</strong></td>
+                    <td>Profissional de nível superior (não necessariamente médico)</td>
+                    <td>Médico (preferencialmente psiquiatra)</td>
+                </tr>
+                <tr>
+                    <td><strong>Fiscalização</strong></td>
+                    <td>MDS + Vigilância (social)</td>
+                    <td>ANVISA + CFM (sanitária)</td>
+                </tr>
+                <tr>
+                    <td><strong>Benefícios Fiscais</strong></td>
+                    <td>Isenções (CEBAS)</td>
+                    <td>Nenhum</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div class="highlight">
+            <h3>Considerações Gerais e Atualizações 2025</h3>
+            <p><strong>Tempos e Custos:</strong> 6-12 meses para ambos; custos variam (obras ~R$100k-500k). Inicia com CNPJ e consulta SEBRAE.</p>
+            <p><strong>Atualizações 2025:</strong> Nota Técnica ANVISA 14/2025 esclarece enquadramento CNAE; não há mudanças maiores na Lei 13.840/2019.</p>
+            <p><strong>Riscos:</strong> Ambas proíbem discriminação e garantem direitos humanos. Para lucrativas, ênfase na ética profissional.</p>
+            <p><strong>Recomendação:</strong> Para detalhes por estado (ex. São Paulo vs. Rio), contate ANVISA (www.gov.br/anvisa) ou MDS (www.gov.br/mds). Consulte sempre um advogado para adaptações estaduais/municipais.</p>
+        </div>
+    </div>
+    
+    <footer class="footer">
+        <div class="container">
+            <p>Este documento tem caráter informativo e não substitui consulta jurídica especializada.</p>
+            <p class="legal-note">Baseado na legislação vigente em 2025, incluindo Lei 13.840/2019, normativas da ANVISA e regulamentações do MDS.</p>
+        </div>
+    </footer>
+</body>
+</html>
